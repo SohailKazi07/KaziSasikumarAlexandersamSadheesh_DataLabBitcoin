@@ -1,0 +1,6 @@
+Drop_Rank,Crash_Date,Crash_Event,Bitcoin_Daily_%_Change,Ethereum_Daily_%_Change,Bitcoin_Intraday_Volatility_%,Ethereum_Intraday_Volatility_%,Ethereum_vs_Bitcoin_Reaction_Difference_%,Conclusion
+1,2017-06-21,ICO bubble shakeout,-4.02,-7.35,9.71,20.57,-3.33,ETH REACTED MORE SEVERELY
+2,2017-09-04,China ICO ban,-9.04,-14.33,7.14,20.50,-5.28,ETH REACTED MORE SEVERELY
+3,2018-01-17,Start of 2018 crash,+1.40,-4.01,9.24,34.46,-5.41,ETH REACTED MORE SEVERELY
+4,2018-02-05,Capitulation leg,+6.84,-15.93,6.58,30.24,-22.77,ETH REACTED MORE SEVERELY
+5,2018-11-15,Late-2018 breakdown,-3.35,+0.21,7.41,8.83,+3.57,ETH REACTED LESS SEVERELY
